@@ -1,4 +1,4 @@
-# Workshop Praxis Repp
+# Workshop Praxis Repo
 
 ## Skripte
 
