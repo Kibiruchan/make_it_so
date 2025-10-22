@@ -1,4 +1,4 @@
-# 1 Aufgabe: `LCARSTabs` verbessern in [`LCARS-console`](../src/app/features/LCARS-console/LCARSConsole.tsx)
+# 2. Aufgabe: `LCARSTabs` verbessern in [`LCARS-console`](../src/app/features/LCARS-console/LCARSConsole.tsx)
 
 👉 Ziel: Die Komponente LCARSTabs entkoppeln, Logik auslagern und die Darstellung in wiederverwendbare Compound Components aufteilen.
 

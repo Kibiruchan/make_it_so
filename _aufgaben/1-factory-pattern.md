@@ -1,4 +1,4 @@
-# 2. Aufgabe: [`EngineeringPanel`](../src/app/features/engineering/EngineeringPanel.tsx) aufräumen und verbessern
+# 1. Aufgabe: [`EngineeringPanel`](../src/app/features/engineering/EngineeringPanel.tsx) aufräumen und verbessern
 
 👉 Ziel: Sensor-Status-Anzeigen modularisieren und die Datenverarbeitung flexibel machen, indem Factory Functions verwendet werden.
 

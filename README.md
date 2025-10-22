@@ -84,6 +84,6 @@ Hier liegen die Eingangeskomponenten für eine bestimmte Seite, dies könnte der
 
 Ich habe 3 Aufgaben / Übungen definiert und in eigenen Docs beschrieben. Sie können in beliebiger Reihenfolge erledigt werden! Sucht euch raus, was ihr gerne als erstes / generell machen möchtet und los geht's 🚀
 
-- [Composition Pattern Aufgabe](_aufgaben/1-composite-pattern.md)
 - [Factory Pattern Aufgabe](_aufgaben/2-factory-pattern.md)
+- [Composition Pattern Aufgabe](_aufgaben/1-composite-pattern.md)
 - [Strategy Pattern Aufgabe](_aufgaben/3-strategy-pattern.md)
