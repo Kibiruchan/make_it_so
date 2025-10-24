@@ -5,7 +5,7 @@ import {
   getLifeSupportStatusFirst,
   getWeaponsStatusFirst,
 } from "src/api/sensors";
-import clsx from "clsx";
+import { StatusIndicator } from "src/app/features/engineering/components/StatusIndicator";
 
 function EngineeringPanel() {
   const [warpCoreStatus, setWarpCoreStatus] = useState("Loading...");
@@ -35,54 +35,22 @@ function EngineeringPanel() {
     <>
       <h2>Status der Systeme</h2>
       <ul className={"list-group list-group-flush"}>
-        <li className={"d-flex list-group-item gap-3"}>
-          <div>Warp-Kern: </div>
-          <div
-            className={clsx(
-              "badge align-self-center",
-              warpCoreStatus === "Critical"
-                ? "text-bg-danger"
-                : "text-bg-success"
-            )}
-          >
-            {warpCoreStatus}
-          </div>
-        </li>
-        <li className={"d-flex list-group-item gap-3"}>
-          <div>Schilde:</div>
-          <div
-            className={clsx(
-              "badge align-self-center",
-              shieldStatus === "Active" ? "text-bg-danger" : "text-bg-success"
-            )}
-          >
-            {shieldStatus}
-          </div>
-        </li>
-        <li className={"d-flex list-group-item gap-3"}>
-          <div>Lebenserhaltung:</div>
-          <div
-            className={clsx(
-              "badge align-self-center",
-              Number(lifeSupportStatus) <= 50
-                ? "text-bg-danger"
-                : "text-bg-success"
-            )}
-          >
-            {lifeSupportStatus}
-          </div>
-        </li>
-        <li className={"d-flex list-group-item gap-3"}>
-          <div>Waffen:</div>
-          <div
-            className={clsx(
-              "badge align-self-center",
-              weaponsStatus === "Offline" ? "text-bg-danger" : "text-bg-success"
-            )}
-          >
-            {weaponsStatus}
-          </div>
-        </li>
+        <StatusIndicator
+          functionName="Warp-Kern"
+          warpCoreStatus={warpCoreStatus as "Optimal" | "Critical"}
+        />
+        <StatusIndicator
+          functionName="Schilde"
+          warpCoreStatus={shieldStatus as "Optimal" | "Critical"}
+        />
+        <StatusIndicator
+          functionName="Lebenserhaltung"
+          warpCoreStatus={lifeSupportStatus as "Optimal" | "Critical"}
+        />
+        <StatusIndicator
+          functionName="Waffen"
+          warpCoreStatus={weaponsStatus as "Optimal" | "Critical"}
+        />
       </ul>
     </>
   );

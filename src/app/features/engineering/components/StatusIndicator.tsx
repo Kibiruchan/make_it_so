@@ -1,20 +1,28 @@
-// Fleissaufgabe?
+import clsx from "clsx";
 
-// <li className={"d-flex list-group-item gap-3"}>
-//   <div>Warp-Kern:</div>
-//   <div
-//     className={clsx(
-//       "badge align-self-center",
-//       warpCoreStatus === "Critical"
-//         ? "text-bg-danger"
-//         : "text-bg-success"
-//     )}
-//   >
-//     {warpCoreStatus}
-//   </div>
-// </li>
+interface StatusIndicatorProps {
+  functionName: string;
+  warpCoreStatus: "Optimal" | "Critical";
+}
 
-// könnte eine eigene Komponente sein, so dass wir es nicht mehrfach definieren müssen.
+function StatusIndicator({
+  functionName,
+  warpCoreStatus,
+}: StatusIndicatorProps) {
+  return (
+    <li className={"d-flex list-group-item gap-3"}>
+      <div>{functionName}: </div>
+      <div
+        className={clsx(
+          "badge align-self-center",
+          warpCoreStatus === "Critical" ? "text-bg-danger" : "text-bg-success"
+        )}
+      >
+        {warpCoreStatus}
+      </div>
+    </li>
+  );
+}
 
-// VORSICHT: Eine React Komponente die nicht _ausschliesslich_ in einer Liste (ul/ol) verwendet wird, sollte niemals
-// einfach ein <li /> zurückgeben. Die Verantwortung dafür sollte ausserhalt der Komponente liegen.
+export { StatusIndicator };
+export type { StatusIndicatorProps };
